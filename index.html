@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kngu — Fresh Flowers & Bouquets</title>
+  <meta name="description" content="Kngu offers hand-picked fresh flowers, bouquets and arrangements crafted by skilled florists. Free delivery on orders over $50." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       TOP ANNOUNCEMENT BAR
+  ════════════════════════════════════════ -->
+  <div class="topbar" id="topbar">
+    <span>All featured products&nbsp;<strong>50% off</strong>&nbsp;—&nbsp;<a href="#">Shop Now</a></span>
+    <button class="topbar-close" aria-label="Dismiss announcement">×</button>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       SITE HEADER
+  ════════════════════════════════════════ -->
+  <header class="header" id="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Kngu home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" focusable="false">
+          <circle cx="14" cy="14" r="13" stroke="var(--rose)" stroke-width="1.8"/>
+          <path d="M14 5c-1.8 2.8-5 4.8-5 8.2a5 5 0 0010 0C19 9.8 15.8 7.8 14 5z" fill="var(--rose)"/>
+          <path d="M10 13.5c1 0 2-1 3-2.5" stroke="#fff" stroke-width="1" stroke-linecap="round" opacity=".5"/>
+        </svg>
+        <span>Kngu.</span>
+      </a>
+
+      <!-- Primary navigation -->
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="index.html" class="active">Home</a></li>
+
+          <li class="has-dropdown">
+            <a href="#" aria-haspopup="true" aria-expanded="false">
+              Shop <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown" role="menu">
+              <li role="none"><a href="#" role="menuitem">Roses</a></li>
+              <li role="none"><a href="#" role="menuitem">Tulips</a></li>
+              <li role="none"><a href="#" role="menuitem">Lilies</a></li>
+              <li role="none"><a href="#" role="menuitem">Sunflowers</a></li>
+              <li role="none"><a href="#" role="menuitem">Mixed Bouquets</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <a href="#" aria-haspopup="true" aria-expanded="false">
+              Blog <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown" role="menu">
+              <li role="none"><a href="#" role="menuitem">Flower Tips</a></li>
+              <li role="none"><a href="#" role="menuitem">Seasonal Guides</a></li>
+              <li role="none"><a href="#" role="menuitem">Gifting Ideas</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <a href="#" aria-haspopup="true" aria-expanded="false">
+              Pages <span class="chevron" aria-hidden="true">▾</span>
+            </a>
+            <ul class="dropdown" role="menu">
+              <li role="none"><a href="#" role="menuitem">About Us</a></li>
+              <li role="none"><a href="#" role="menuitem">Our Team</a></li>
+              <li role="none"><a href="#" role="menuitem">FAQ</a></li>
+              <li role="none"><a href="#" role="menuitem">Store Locator</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header actions -->
+      <div class="header-actions">
+        <label class="search-wrap" aria-label="Search products">
+          <input type="search" placeholder="Search our store…" aria-label="Search" />
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </label>
+
+        <a href="#" class="icon-btn" aria-label="My account">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+        </a>
+
+        <a href="#" class="icon-btn cart-btn" aria-label="Shopping cart, 1 item">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" aria-hidden="true">1</span>
+        </a>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ════════════════════════════════════════
+       HERO SLIDER
+  ════════════════════════════════════════ -->
+  <section class="hero" aria-label="Featured promotions">
+
+    <!-- Slide 1 -->
+    <div class="hero-slide active" aria-hidden="false">
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88df5691cc42?w=1600&auto=format&fit=crop&q=80')" role="img" aria-label="Pink tulips arrangement"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-badge">20% Off for New Members</p>
+        <h1>Happy<br>Mother's Day!</h1>
+        <p class="hero-sub">Bouquets your mum will love.</p>
+        <a href="#" class="btn btn-primary">Start Shopping</a>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="hero-slide" aria-hidden="true">
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=1600&auto=format&fit=crop&q=80')" role="img" aria-label="Yellow tulips field"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-badge">Spring Collection</p>
+        <h1>Fresh From<br>The Garden.</h1>
+        <p class="hero-sub">Seasonal arrangements crafted with love.</p>
+        <a href="#" class="btn btn-primary">Explore Now</a>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="hero-slide" aria-hidden="true">
+      <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1487530811015-780ad8f4af19?w=1600&auto=format&fit=crop&q=80')" role="img" aria-label="Tropical leaves"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-badge">Free Delivery Over $50</p>
+        <h1>Gifting Made<br>Beautiful.</h1>
+        <p class="hero-sub">Hand-picked, artisan-arranged, delivered fresh.</p>
+        <a href="#" class="btn btn-primary">Send a Gift</a>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="slider-prev" aria-label="Previous slide">&#8592;</button>
+    <button class="slider-next" aria-label="Next slide">&#8594;</button>
+    <div class="slider-dots" role="tablist" aria-label="Slide navigation">
+      <span class="dot active" role="tab" aria-selected="true"  aria-label="Slide 1"></span>
+      <span class="dot"        role="tab" aria-selected="false" aria-label="Slide 2"></span>
+      <span class="dot"        role="tab" aria-selected="false" aria-label="Slide 3"></span>
+    </div>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FEATURES / TRUST BAR
+  ════════════════════════════════════════ -->
+  <section class="features-bar" aria-label="Our promises">
+    <div class="container features-grid">
+
+      <div class="feature reveal">
+        <div class="feature-icon rose-bg" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9">
+            <rect x="1" y="3" width="15" height="13" rx="2"/>
+            <path d="M16 8h4l3 3v5h-7V8z"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Free Delivery</strong>
+          <p>Free shipping on all orders over $50. Same-day available.</p>
+        </div>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-icon green-bg" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Online Order</strong>
+          <p>Order anytime, 24/7. Easy checkout and order tracking.</p>
+        </div>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-icon purple-bg" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9">
+            <path d="M12 22s-8-4.5-8-11.8A8 8 0 0112 2a8 8 0 018 8.2c0 7.3-8 11.8-8 11.8z"/>
+            <circle cx="12" cy="10" r="3" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Freshness Guaranteed</strong>
+          <p>100% fresh flowers or your money back. No questions asked.</p>
+        </div>
+      </div>
+
+      <div class="feature reveal">
+        <div class="feature-icon orange-bg" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9">
+            <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+          </svg>
+        </div>
+        <div>
+          <strong>Made by Artisans</strong>
+          <p>Every bouquet is hand-arranged by our expert florist team.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       NEW PRODUCTS
+  ════════════════════════════════════════ -->
+  <section class="section products-section" aria-labelledby="new-products-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 id="new-products-heading">New Products</h2>
+        <p>A perfect blend of creativity, energy, happiness and love — let us arrange a smile for you.</p>
+      </div>
+
+      <div class="products-grid" role="list">
+
+        <!-- Card 1 -->
+        <article class="product-card reveal" role="listitem">
+          <div class="badge sale">Sale</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1471086569966-db3eebc25a59?w=500&auto=format&fit=crop&q=80" alt="Spring Snowflake white flower in a blue pot" loading="lazy" />
+            <div class="product-actions" aria-label="Quick actions">
+              <button title="Add to cart" aria-label="Add Spring Snowflake to cart">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </button>
+              <button title="Add to wishlist" aria-label="Wishlist Spring Snowflake">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+              <button title="Quick view" aria-label="Quick view Spring Snowflake">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Spring Snowflake</h4>
+            <div class="price">
+              <del aria-label="Was $39.00">$39.00</del>
+              <span aria-label="Now $29.00">$29.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card reveal" role="listitem">
+          <div class="badge hot">Hot</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500&auto=format&fit=crop&q=80" alt="Pink Gapspot bouquet in a white vase" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Pink Gapspot to cart">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </button>
+              <button title="Add to wishlist" aria-label="Wishlist Pink Gapspot">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+              <button title="Quick view" aria-label="Quick view Pink Gapspot">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4>Pink Gapspot</h4>
+            <div class="price"><span>$60.00</span></div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card reveal" role="listitem">
+          <div class="badge new">New</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1502977249166-824b3a8a4d6d?w=500&auto=format&fit=crop&q=80" alt="Scarlet Sage vibrant pink flowers" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Scarlet Sage to cart">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </button>
+              <button title="Add to wishlist" aria-label="Wishlist Scarlet Sage">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+              <button title="Quick view" aria-label="Quick view Scarlet Sage">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Scarlet Sage</h4>
+            <div class="price">
+              <del aria-label="Was $248.00">$248.00</del>
+              <span aria-label="Now $199.00">$199.00</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card reveal" role="listitem">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500&auto=format&fit=crop&q=80" alt="Foxglove tall purple flower spire" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Foxglove Flower to cart">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+              </button>
+              <button title="Add to wishlist" aria-label="Wishlist Foxglove Flower">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+              </button>
+              <button title="Quick view" aria-label="Quick view Foxglove Flower">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4>Foxglove Flower</h4>
+            <div class="price"><span>$119.00</span></div>
+          </div>
+        </article>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       PROMO BANNER — Surprise Your Valentine
+  ════════════════════════════════════════ -->
+  <section class="promo-banner" aria-labelledby="promo-heading">
+    <div class="container promo-inner">
+
+      <div class="promo-images reveal">
+        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=800&auto=format&fit=crop&q=80" alt="A stunning arrangement of yellow tulips" loading="lazy" />
+      </div>
+
+      <div class="promo-text reveal">
+        <h2 id="promo-heading">Surprise Your Valentine!<br><em>Let us arrange a smile for her.</em></h2>
+        <p>When flowers are our inspiration to create lasting memories, whatever the occasion — inspiration is always waiting to be arranged into something beautiful.</p>
+        <ul>
+          <li>Hand-picked just for you</li>
+          <li>Arranged by certified florists</li>
+          <li>Delivered fresh, every time</li>
+        </ul>
+        <a href="#" class="btn btn-primary">More Details</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FEATURED ITEMS
+  ════════════════════════════════════════ -->
+  <section class="section products-section" aria-labelledby="featured-heading">
+    <div class="container">
+
+      <div class="section-header">
+        <h2 id="featured-heading">Featured Items</h2>
+        <p>A perfect blend of creativity, energy, happiness and love — let us arrange a smile for you.</p>
+        <div class="filter-tabs" role="tablist" aria-label="Product filter">
+          <button class="filter-tab active" role="tab" aria-selected="true">Shop</button>
+          <button class="filter-tab" role="tab" aria-selected="false">Featured</button>
+          <button class="filter-tab" role="tab" aria-selected="false">On Sale</button>
+        </div>
+      </div>
+
+      <div class="products-grid eight-grid" role="list">
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge sale">-20%</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1487530811015-780ad8f4af19?w=500&auto=format&fit=crop&q=80" alt="Lily Happy Palm tropical pink flower" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Lily Happy Palm to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Lily Happy Palm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Lily Happy Palm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Lily Happy Palm</h4>
+            <div class="price"><del>$39.00</del><span>$29.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge hot">-15%</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559563458-527698bf5295?w=500&auto=format&fit=crop&q=80" alt="Mini Roses small pink roses cluster" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Mini Roses to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Mini Roses"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Mini Roses"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4>Mini Roses</h4>
+            <div class="price"><del>$93.00</del><span>$45.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge sale">Sale</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1471086569966-db3eebc25a59?w=500&auto=format&fit=crop&q=80" alt="Spring Snowflake white delicate flower" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Spring Snowflake to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Spring Snowflake"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Spring Snowflake"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Spring Snowflake</h4>
+            <div class="price"><del>$74.00</del><span>$44.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge new">-25%</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=500&auto=format&fit=crop&q=80" alt="Pink Gapspot arrangement" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Pink Gapspot to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Pink Gapspot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Pink Gapspot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4>Pink Gapspot</h4>
+            <div class="price"><del>$60.00</del><span>$44.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548460654-b8b8a741b8e3?w=500&auto=format&fit=crop&q=80" alt="Sweet Alyssum small white cluster flowers" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Sweet Alyssum to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Sweet Alyssum"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Sweet Alyssum"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="3 out of 5 stars">★★★☆☆</div>
+            <h4>Sweet Alyssum</h4>
+            <div class="price"><span>$45.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge sale">-18%</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1502977249166-824b3a8a4d6d?w=500&auto=format&fit=crop&q=80" alt="Summer Savory purple flowers" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Summer Savory to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Summer Savory"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Summer Savory"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Summer Savory</h4>
+            <div class="price"><del>$388.00</del><span>$30.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500&auto=format&fit=crop&q=80" alt="Rock Gapspot peach and cream flowers" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Rock Gapspot to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Rock Gapspot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Rock Gapspot"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+            <h4>Rock Gapspot</h4>
+            <div class="price"><span>$30.00</span></div>
+          </div>
+        </article>
+
+        <article class="product-card reveal" role="listitem">
+          <div class="badge hot">Hot</div>
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1487530811015-780ad8f4af19?w=500&auto=format&fit=crop&q=80" alt="Majesty Palm lush green tropical plant" loading="lazy" />
+            <div class="product-actions">
+              <button title="Add to cart" aria-label="Add Majesty Palm to cart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></button>
+              <button title="Add to wishlist" aria-label="Wishlist Majesty Palm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></button>
+              <button title="Quick view" aria-label="Quick view Majesty Palm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <h4>Majesty Palm</h4>
+            <div class="price"><span>$19.00</span></div>
+          </div>
+        </article>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       TESTIMONIAL SECTION
+  ════════════════════════════════════════ -->
+  <section class="testimonial-section" aria-label="Customer testimonial">
+    <div class="testimonial-bg" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88df5691cc42?w=1600&auto=format&fit=crop&q=80')"></div>
+    <div class="testimonial-overlay"></div>
+
+    <div class="container testimonial-content">
+      <div class="quote-icon" aria-hidden="true">"</div>
+      <blockquote>
+        <p class="quote-text">Felix eu pede nulla pretium. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus ligula — felix eu pede nulla pretium. These flowers made my wedding day absolutely unforgettable.</p>
+        <footer class="quote-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&auto=format&fit=crop&q=80" alt="Toni, CEO" loading="lazy" />
+          <div>
+            <strong>Toni</strong>
+            <span>CEO</span>
+          </div>
+        </footer>
+      </blockquote>
+      <div class="slider-dots light" role="tablist" aria-label="Testimonials navigation">
+        <span class="dot active" role="tab" aria-selected="true"></span>
+        <span class="dot" role="tab" aria-selected="false"></span>
+        <span class="dot" role="tab" aria-selected="false"></span>
+      </div>
+    </div>
+
+    <button class="slider-prev light" aria-label="Previous testimonial">&#8592;</button>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FLOWER EXPERTS
+  ════════════════════════════════════════ -->
+  <section class="section experts-section" aria-labelledby="experts-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="experts-heading">Flower Experts</h2>
+        <p>A perfect blend of creativity, energy, happiness and love — let us arrange a smile for you.</p>
+      </div>
+      <div class="experts-grid" role="list">
+
+        <div class="expert reveal" role="listitem">
+          <div class="expert-img-wrap">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&auto=format&fit=crop&q=80" alt="Maroon Alonso, biologist" loading="lazy" />
+          </div>
+          <h4>Maroon Alonso</h4>
+          <p>Biologist</p>
+        </div>
+
+        <div class="expert reveal" role="listitem">
+          <div class="expert-img-wrap">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&h=300&auto=format&fit=crop&q=80" alt="Shara Hilsen, photographer" loading="lazy" />
+          </div>
+          <h4>Shara Hilsen</h4>
+          <p>Photographer</p>
+        </div>
+
+        <div class="expert reveal" role="listitem">
+          <div class="expert-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&auto=format&fit=crop&q=80" alt="Tervi Green, founder" loading="lazy" />
+          </div>
+          <h4>Tervi Green</h4>
+          <p>Founder</p>
+        </div>
+
+        <div class="expert reveal" role="listitem">
+          <div class="expert-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=300&h=300&auto=format&fit=crop&q=80" alt="Aimee Dainej, florist" loading="lazy" />
+          </div>
+          <h4>Aimee Dainej</h4>
+          <p>Florist</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       BLOG
+  ════════════════════════════════════════ -->
+  <section class="section blog-section" aria-labelledby="blog-heading">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="blog-heading">From Our Blog</h2>
+        <p>A perfect blend of creativity, energy, happiness and love — let us arrange a smile for you.</p>
+      </div>
+      <div class="blog-grid">
+
+        <article class="blog-card reveal">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1490750967868-88df5691cc42?w=700&auto=format&fit=crop&q=80" alt="Colourful flower arrangement" loading="lazy" />
+            <time class="blog-date" datetime="2024-08-01">August 2024</time>
+          </div>
+          <div class="blog-body">
+            <h3><a href="#">Flower Beauty</a></h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+            <a href="#" class="blog-link">Continue Reading →</a>
+            <div class="blog-meta">
+              <span aria-label="0 comments">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                0
+              </span>
+              <span aria-label="0 likes">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                0
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=700&auto=format&fit=crop&q=80" alt="Local florist at work with yellow tulips" loading="lazy" />
+            <time class="blog-date" datetime="2024-08-10">August 2024</time>
+          </div>
+          <div class="blog-body">
+            <h3><a href="#">Local Florista</a></h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+            <a href="#" class="blog-link">Continue Reading →</a>
+            <div class="blog-meta">
+              <span aria-label="0 comments">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                0
+              </span>
+              <span aria-label="0 likes">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                0
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&auto=format&fit=crop&q=80" alt="Couple celebrating with flowers" loading="lazy" />
+            <time class="blog-date" datetime="2024-08-18">August 2024</time>
+          </div>
+          <div class="blog-body">
+            <h3><a href="#">Flower Power</a></h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+            <a href="#" class="blog-link">Continue Reading →</a>
+            <div class="blog-meta">
+              <span aria-label="0 comments">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                0
+              </span>
+              <span aria-label="0 likes">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                0
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       NEWSLETTER
+  ════════════════════════════════════════ -->
+  <section class="newsletter-section" aria-labelledby="newsletter-heading">
+    <div class="container newsletter-inner">
+      <h2 id="newsletter-heading">Join The Colorful Bunch!</h2>
+      <p style="color:var(--mid);font-size:.9rem;margin-bottom:28px;">Subscribe for exclusive offers, seasonal collections and floral inspiration.</p>
+      <div class="newsletter-form" role="form" aria-label="Email newsletter sign-up">
+        <label for="newsletter-email" class="sr-only">Your email address</label>
+        <input type="email" id="newsletter-email" placeholder="Your email address…" autocomplete="email" />
+        <button class="btn btn-primary" type="button" onclick="handleSubscribe(this)">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container footer-top">
+
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="index.html" class="logo footer-logo" aria-label="Kngu home">
+          <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="var(--rose)" stroke-width="1.8"/>
+            <path d="M14 5c-1.8 2.8-5 4.8-5 8.2a5 5 0 0010 0C19 9.8 15.8 7.8 14 5z" fill="var(--rose)"/>
+          </svg>
+          <span>Kngu.</span>
+        </a>
+        <p>A perfect blend of creativity, energy, communication, happiness and love — let us arrange a smile for you.</p>
+        <nav class="socials" aria-label="Social media links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter / X">𝕏</a>
+          <a href="#" aria-label="Instagram">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest">P</a>
+        </nav>
+      </div>
+
+      <!-- Info -->
+      <div class="footer-col">
+        <h5>Information</h5>
+        <ul>
+          <li><a href="#">Search Terms</a></li>
+          <li><a href="#">Advanced Search</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Store Location</a></li>
+          <li><a href="#">Orders &amp; Returns</a></li>
+        </ul>
+      </div>
+
+      <!-- Account -->
+      <div class="footer-col">
+        <h5>My Account</h5>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">Legal Notice</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Help -->
+      <div class="footer-col">
+        <h5>Help</h5>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Pricing Plans</a></li>
+          <li><a href="#">Track Your Order</a></li>
+          <li><a href="#">Returns Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Service -->
+      <div class="footer-col">
+        <h5>Customer Service</h5>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">Checkout</a></li>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Legal Notice</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container">
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2024 Kngu. All Rights Reserved.</p>
+        <div class="payment-icons" aria-label="Accepted payment methods">
+          <span>VISA</span>
+          <span>MC</span>
+          <span>PayPal</span>
+          <span>Amex</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Visually hidden utility class -->
+  <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
+
+  <script>
+    function handleSubscribe(btn) {
+      const input = btn.previousElementSibling;
+      if (input && input.value.includes('@')) {
+        btn.textContent = 'Subscribed ✓';
+        btn.style.background = '#5aab6a';
+        input.value = '';
+        setTimeout(() => { btn.textContent = 'Subscribe'; btn.style.background = ''; }, 3500);
+      } else if (input) {
+        input.style.borderColor = 'var(--rose)';
+        input.focus();
+        setTimeout(() => { input.style.borderColor = ''; }, 2000);
+      }
+    }
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
